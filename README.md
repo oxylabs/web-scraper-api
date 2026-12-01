@@ -265,7 +265,7 @@ Push-Pull job results are available for at least 24 hours after completion.
 
 ## Rate Limits and Batch Requests
 
-Job-submission rate limits depend on your subscription plan. We have multiple regular and enterprise plans available, starting from Free trial, Micro, Starter, Advanced, to Venture, Business, Corporate, and even Custom+ plans for you to choose based on your necessity. See the [Rate Limits](https://developers.oxylabs.io/products/web-scraper-api/usage-and-billing/rate-limits?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) documentation for current values.
+Job-submission rate limits depend on your subscription plan. We have multiple regular and enterprise plans available, starting from Micro, Starter, Advanced, to Venture, Business, Corporate, and even Custom+ plans for you to choose based on your necessity. See the [Rate Limits](https://developers.oxylabs.io/products/web-scraper-api/usage-and-billing/rate-limits?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) documentation for current values.
 
 For high-volume workloads, Push-Pull's [batch endpoint](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) accepts up to 5,000 `query` or `url` values per request. All other parameters in a batch are singular and apply to every job in the batch.
 
