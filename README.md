@@ -1,5 +1,5 @@
 # Web Scraper API
-[![web-scraper-api](https://github.com/oxylabs/web-scraper-api/blob/main/Github-banner-Web%20Scraper%20API-1532x354.jpg)](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877)
+[![web-scraper-api](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/145-and-157-web-scraper-api.png)](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
