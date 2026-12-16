@@ -1,5 +1,5 @@
 # Web Scraper API
-[![web-scraper-api](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/145-and-157-web-scraper-api.png)](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877)
+[![web-scraper-api](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/145-and-157-web-scraper-api.png)](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -9,7 +9,8 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-# Web Scraper API
+## Table of contents
+
 - [What is Web Scraper API?](#what-is-web-scraper-api)
 - [Key Features](#key-features)
   - [All-in-One Web Data Collection](#all-in-one-web-data-collection)
@@ -25,17 +26,21 @@
 - [Supported Targets](#supported-targets)
 - [Web Scraper API vs. Web Unblocker vs. Agent Browser](#web-scraper-api-vs-web-unblocker-vs-agent-browser)
   - [When to Choose Each](#when-to-choose-each)
-- [Common Use Cases](#common-use-cases)
+- [Practical use cases](#practical-use-cases)
 - [Output Formats and Delivery](#output-formats-and-delivery)
 - [Rate Limits and Batch Requests](#rate-limits-and-batch-requests)
-- [Learn More](#learn-more)
-- [Contact Us](#contact-us)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
 
-Welcome to the official repository overview for Oxylabs' [Web Scraper API](https://oxylabs.io/products/scraper-api/webs?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877). This guide is a developer-focused, technical reference covering what Web Scraper API is, how it works, its key features, supported targets, and when it fits your web scraping pipeline. It also serves as the central hub linking to all Web Scraper API-related repositories, code examples, and integrations.
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) instead.
+
+Welcome to the official repository overview for Oxylabs' [Web Scraper API](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877). This guide is a developer-focused, technical reference covering what Web Scraper API is, how it works, its key features, supported targets, and when it fits your web scraping pipeline. It also serves as the central hub linking to all Web Scraper API-related repositories, code examples, and integrations.
 
 ## What is Web Scraper API?
 
-Web Scraper API is an all-in-one web data collection solution designed for extracting real-time data at scale from any public website. It combines proxies, uninterrupted access, crawling, and parsing into a single API, so you don't have to manage separate tools or maintain scraping infrastructure yourself.
+Web Scraper API is an all-in-one web data collection solution designed for extracting real-time data at scale from any public website. It combines proxies, request handling, crawling, and parsing into a single API, so you don't have to manage separate tools or maintain scraping infrastructure yourself.
 
 The product covers every stage of web scraping – from sending requests and handling interferences with IPs and CAPTCHAs, to rendering JavaScript, parsing the response, and delivering the result to your preferred storage. You send a single API request specifying a target URL or query, and Web Scraper API returns either raw HTML or structured JSON ready for use.
 
@@ -229,17 +234,18 @@ Oxylabs offers three scraping products, each suited to a different level of cont
 
 For Oxylabs' AI-tuned search retrieval product (different category – LLM-grade search results rather than scraping), check out [Fast Search API](https://oxylabs.io/products/scraper-api/fast-search?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877).
 
-## Common Use Cases
+## Practical use cases
 
 Web Scraper API is the right choice when your goal is reliable, structured data from public websites at scale, without owning the scraping infrastructure. Common scenarios include:
 
-1. **E-commerce intelligence** – real-time pricing, stock levels, product details, and reviews across competitor marketplaces for dynamic pricing, assortment monitoring, and brand reputation tracking.
-2. **SEO and LLM monitoring** – scraping SERP data (Google, Bing) and AI platforms (ChatGPT) to monitor brand visibility, rankings, AI-generated mentions, featured snippets, and local pack results. Useful for combined SEO and GEO (generative engine optimization) strategies.
-3. **AI development and training data** – high-quality, structured datasets from multiple sources (text, video metadata, e-commerce listings) for training and fine-tuning language and multimodal models, including real-time data to keep models current.
-4. **Real estate analytics** – property listings, prices, location data, and rental rates from sources like Zillow and Airbnb for trend analysis and valuation.
-5. **Travel industry insights** – flight prices, hotel availability, and customer reviews for competitive analysis and offer optimization.
-6. **Entertainment market research** – social signals, ratings, and audience insights from platforms like TikTok, IMDb, or Netflix for content strategy and engagement analysis.
-7. **Generic web data extraction** – any public website via the `universal` source, with optional rendering and Custom Parser.
+| Use case | What you get |
+| --- | --- |
+| E-commerce intelligence | Pricing, stock, product details and reviews across marketplaces |
+| SEO and LLM monitoring | SERP and AI-platform results, for ranking and brand-visibility tracking |
+| AI training data | Structured datasets from many sources, for training and fine-tuning models |
+| Real estate analytics | Listings, prices and location data for trend analysis and valuation |
+| Travel insights | Flight prices, hotel availability and reviews for competitive analysis |
+| Generic web extraction | Any public page through the `universal` source, rendered and parsed |
 
 If your task requires real browser interaction (multi-step clicks, form fills, login state across pages), Agent Browser is usually the better fit. If you just need a proxy layer that gives access to targets for an existing pipeline, use Web Unblocker.
 
@@ -272,14 +278,46 @@ Some additional product limits worth knowing:
 - The `query` parameter for `google_search` is limited to 2048 characters (multi-byte characters count as 1).
 - A small list of domains is internally interrupted and not accessible via Web Scraper API. If a request to one of these returns with no reliable access, contact support – exceptions are reviewed case by case.
 
-## Learn More
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Is Web Scraper API still available?
+
+It is available to existing customers. The documentation now lists it as *Web Scraper API (Classic)*, and new projects should start on [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877), which this page links to throughout.
+
+### What is the difference between Web Scraper API, Web Unblocker and Agent Browser?
+
+Web Scraper API returns data from a target, Web Unblocker is a proxy layer in front of your own pipeline, and Agent Browser drives a real browser for multi-step interaction. The [comparison](#web-scraper-api-vs-web-unblocker-vs-agent-browser) section sets out when each one fits.
+
+### How are results delivered?
+
+Synchronously in the Realtime response, by callback to your server with Push-Pull, or straight into AWS S3 or Google Cloud Storage. [Output Formats and Delivery](#output-formats-and-delivery) covers each route.
+
+### Can I get structured data instead of HTML?
+
+Yes. Set `"parse": true` to use a dedicated parser for supported targets, or define your own extraction with Custom Parser. Markdown and screenshots are available from the same request.
+
+### How many jobs can one request carry?
+
+The Push-Pull batch endpoint accepts up to 5,000 `query` or `url` values per request. All other parameters in a batch apply to every job in it; see [Rate Limits and Batch Requests](#rate-limits-and-batch-requests).
+
+## Learn more
 
 For detailed configuration, advanced usage, and code examples in multiple languages, check the official documentation:
 
-- [Get started with Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877)
+- [Get started with Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) — the current product for new projects
 - [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877)
 - [Integration methods](https://developers.oxylabs.io/products/web-scraper-api/integration-methods?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877)
 
-## Contact Us
+## Contacts
 
-If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
