@@ -228,11 +228,11 @@ Oxylabs offers three scraping products, each suited to a different level of cont
 
 ### When to Choose Each
 
-- [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) – you want ready-to-use data with a single API call. Best for e-commerce, SERP scraping, AI training data collection, and any workflow where you'd otherwise build your own proxy + uninterrupted access + parser stack.
+- [Web Scraper API](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) – you want ready-to-use data with a single API call. Best for e-commerce, SERP scraping, AI training data collection, and any workflow where you'd otherwise build your own proxy + uninterrupted access + parser stack.
 - [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) – you have an existing scraping pipeline and need a drop-in proxy replacement that handles anti-bot challenges automatically. You keep control of parsing.
 - [Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877) – you need full browser control for JavaScript-heavy SPAs, multi-step interactions, login flows, AI-driven web automation, or workflows that require visual rendering and stateful sessions.
 
-For Oxylabs' AI-tuned search retrieval product (different category – LLM-grade search results rather than scraping), check out [Fast Search API](https://oxylabs.io/products/scraper-api/fast-search?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877).
+For Oxylabs' AI-tuned search retrieval product (different category – LLM-grade search results rather than scraping), check out [Fast Search API](https://oxylabs.io/products/fast-search-api?utm_source=github&utm_medium=referral&utm_content=web-scraper-api&groupid=877).
 
 ## Practical use cases
 
